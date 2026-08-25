@@ -1,0 +1,141 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+quant_agent/  # Conda virtual environment
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data cache
+data_cache/
+*.csv
+!tests/fixtures/sample_ohlcv.csv
+
+# Harness runtime outputs (keep reports/examples/ for repo samples)
+reports/traces/
+reports/test_traces/
+reports/_debug_ev/
+reports/eval_runs/
+reports/eval_regression_v1.json
+reports/eval_regression_v1.md
+reports/eval_capability_v1.json
+reports/eval_capability_v1.md
+reports/eval_retrieval_v1.json
+reports/eval_retrieval_v1.md
+reports/eval_reliability_v1.json
+reports/eval_reliability_v1.md
+reports/pilot_benchmark.json
+reports/pilot_benchmark.md
+src/reports/
+
+# Generated outputs (optional - you can keep demo_output/ for showcase)
+# demo_output/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Environment variables and secrets
+.env
+.env.local
+*.key
+*.pem
+secrets.yaml
+config.yaml
+config.json
+
+# Models and checkpoints (if large)
+models/
+*.pth
+*.pt
+*.h5
+*.ckpt
+*.zip
+
+# Large data files
+*.h5
+*.hdf5
+*.parquet
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Deployment helper files (not core code)
+部署到GitHub_总结.md
+GITHUB_DEPLOYMENT_GUIDE_CN.md
+GITHUB_DEPLOYMENT.md
+GITHUB_QUICK_START.md
+GITHUB_UPLOAD_CHECKLIST.md
+GITHUB_DEPLOY_INSTRUCTIONS.md
+README_GITHUB_UPLOAD.md
+deploy_to_github.ps1
+check_git_status.ps1
+check_upload_files.ps1
+remove_unwanted_files.ps1
+DEPLOYMENT_SUMMARY.md
+
+# Evaluation and analysis documents (not core code)
+LLM_AGENT_EVALUATION.md
+FUNCTION_CALLING_ANALYSIS.md
+MODULE_MAPPING.md
+LLM_DEMO_RESULTS.md
+README_DEMO_RUN.md
+README_LLM_DEMO.md
+docs/deployment/
+
+# Exclude all .md files except project documentation
+*.md
+!README.md
+!docs/**
+!evalsets/README.md
+
+demo_output/
+reports/harness_report.json
+tests/_checkpoint_tmp/
+tests/_trace_tmp/
